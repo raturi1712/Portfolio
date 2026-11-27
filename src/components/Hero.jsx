@@ -7,10 +7,11 @@ import FunnyAvatar from './ui/FunnyAvatar'
 import useMousePosition from '../hooks/useMousePosition'
 
 const floatingTags = [
-  { label: 'React', x: '-12%', y: '8%', delay: 0 },
-  { label: 'TypeScript', x: '108%', y: '14%', delay: 0.4 },
-  { label: 'FastAPI', x: '-8%', y: '74%', delay: 0.8 },
-  { label: 'Azure', x: '104%', y: '70%', delay: 0.6 },
+  // positions stay inside the avatar box so nothing gets clipped at the viewport edge
+  { label: 'React', side: 'left', x: '-4%', y: '10%', delay: 0 },
+  { label: 'TypeScript', side: 'right', x: '-4%', y: '18%', delay: 0.4 },
+  { label: 'FastAPI', side: 'left', x: '-2%', y: '76%', delay: 0.8 },
+  { label: 'Azure', side: 'right', x: '-2%', y: '70%', delay: 0.6 },
 ]
 
 export default function Hero() {
@@ -36,7 +37,7 @@ export default function Hero() {
         />
       </div>
 
-      <div className="section-pad grid items-center gap-16 py-0 lg:grid-cols-[1.15fr_0.85fr]">
+      <div className="section-pad grid items-center gap-10 py-0 lg:gap-16 lg:grid-cols-[1.15fr_0.85fr]">
         {/* Left: copy */}
         <div>
           <motion.div
@@ -132,7 +133,7 @@ export default function Hero() {
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.5 }}
-          className="relative mx-auto hidden aspect-square w-full max-w-sm lg:block"
+          className="relative order-first mx-auto aspect-square w-full max-w-[17rem] sm:max-w-xs lg:order-none lg:max-w-sm"
         >
           <motion.div
             style={{ x: nx * 18, y: ny * 18 }}
@@ -154,7 +155,7 @@ export default function Hero() {
           {floatingTags.map((tag) => (
             <motion.span
               key={tag.label}
-              style={{ left: tag.x, top: tag.y, x: nx * 30, y: ny * 30 }}
+              style={{ [tag.side]: tag.x, top: tag.y, x: nx * 12, y: ny * 12 }}
               animate={{ y: [0, -14, 0] }}
               transition={{
                 duration: 5,
@@ -162,7 +163,7 @@ export default function Hero() {
                 ease: 'easeInOut',
                 delay: tag.delay,
               }}
-              className="absolute rounded-full glass px-4 py-2 font-mono text-xs text-accent shadow-glass"
+              className="absolute z-20 whitespace-nowrap rounded-full glass px-3 py-1.5 font-mono text-[10px] text-accent shadow-glass sm:px-4 sm:py-2 sm:text-xs"
             >
               {tag.label}
             </motion.span>

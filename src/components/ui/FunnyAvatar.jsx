@@ -39,7 +39,7 @@ export default function FunnyAvatar({ nx = 0, ny = 0 }) {
   return (
     <div className="relative h-full w-full">
       {/* speech bubble */}
-      <div className="pointer-events-none absolute top-4 left-1/2 z-10 w-max max-w-[15rem] -translate-x-1/2">
+      <div className="pointer-events-none absolute left-1/2 top-3 z-10 w-max max-w-[88%] -translate-x-1/2 sm:top-4">
         <AnimatePresence mode="wait">
           <motion.div
             key={quip}
@@ -47,7 +47,7 @@ export default function FunnyAvatar({ nx = 0, ny = 0 }) {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -8, scale: 0.9 }}
             transition={{ duration: 0.3 }}
-            className="relative rounded-2xl glass px-4 py-2 text-center font-mono text-xs text-white/90 shadow-glass"
+            className="relative rounded-2xl glass px-3 py-1.5 text-center font-mono text-[10px] sm:px-4 sm:py-2 sm:text-xs text-white/90 shadow-glass"
           >
             {quips[quip]}
             <span className="absolute -bottom-1.5 left-1/2 h-3 w-3 -translate-x-1/2 rotate-45 border-b border-r border-white/10 bg-ink-800/80" />
