@@ -10,18 +10,18 @@
 export const profile = {
   name: 'Shubham Raturi',
   firstName: 'Shubham',
-  role: 'Frontend Developer',
+  role: 'Full Stack Developer',
   company: 'AAYS Analytics',
   location: 'India',
   // Typing animation rotates through these phrases
   taglines: [
-    'Frontend Developer',
+    'Full Stack Developer',
     'React.js Specialist',
-    'Dashboard & Power BI Engineer',
+    'Python FastAPI Engineer',
     'Azure-Hosted App Builder',
   ],
   summary:
-    "I'm a Frontend Developer at AAYS Analytics who builds fast, accessible and visually refined enterprise applications. My focus is React.js, data-rich dashboards, Power BI integrations and Azure-hosted products — turning complex analytics into interfaces people actually enjoy using.",
+    "I'm a Full Stack Developer at AAYS Analytics who builds fast, accessible and visually refined enterprise applications. My focus is React.js, data-rich dashboards, Python FastAPI backends and Azure-hosted products — turning complex analytics into interfaces people actually enjoy using.",
   // Replace with a real headshot URL or import a local image into /src/assets
   avatar:
     'https://images.unsplash.com/photo-1568602471122-7832951cc4c5?q=80&w=600&auto=format&fit=crop',
@@ -36,14 +36,14 @@ export const profile = {
 export const stats = [
   { value: 1, suffix: '+', label: 'Years Experience' },
   { value: 5, suffix: '+', label: 'Projects Shipped' },
-  { value: 16, suffix: '', label: 'Technologies' },
+  { value: 14, suffix: '', label: 'Technologies' },
   { value: 100, suffix: '%', label: 'Responsive Builds' },
 ]
 
 export const about = {
   paragraphs: [
-    "My journey started as a Frontend Developer Intern at AAYS Analytics in July 2024, where I shipped React.js features, integrated APIs and built responsive dashboards. The work earned a full-time conversion in October 2024.",
-    'Today I work across enterprise applications — embedding Power BI reports, architecting React dashboards, optimizing performance and deploying to Azure. I care about clean architecture, reusable components and pixel-level polish.',
+    "My journey started as a Frontend Developer Intern at AAYS Analytics in July 2024, where I shipped React.js features, integrated APIs and built responsive dashboards. The work earned a full-time conversion in October 2024, where I grew into a Full Stack Developer role.",
+    'Today I work across enterprise applications — building Python FastAPI services, architecting React dashboards, optimizing performance and deploying to Azure. I care about clean architecture, reusable components and pixel-level polish.',
     "Outside of feature work, I obsess over micro-interactions, accessibility and making interfaces feel premium without sacrificing speed.",
   ],
 }
@@ -51,18 +51,18 @@ export const about = {
 export const experience = [
   {
     id: 'aays-fulltime',
-    role: 'Frontend Developer',
+    role: 'Full Stack Developer',
     company: 'AAYS Analytics',
     period: 'October 2024 — Present',
     type: 'Full-time',
     current: true,
     points: [
       'Build and maintain enterprise React applications used across the organization.',
-      'Integrate Power BI reports and embed analytics directly into web products.',
+      'Design and build Python FastAPI services powering web products.',
       'Develop interactive dashboards and optimize rendering performance.',
       'Deploy and maintain Azure-hosted applications with REST API integration.',
     ],
-    stack: ['React.js', 'TypeScript', 'Power BI', 'Azure', 'REST APIs'],
+    stack: ['React.js', 'TypeScript', 'Python', 'FastAPI', 'Azure', 'REST APIs'],
   },
   {
     id: 'aays-intern',
@@ -102,9 +102,8 @@ export const skillCategories = [
     title: 'Backend',
     icon: 'server',
     skills: [
-      { name: 'Node.js', level: 78 },
-      { name: 'Express.js', level: 75 },
-      { name: 'Python', level: 72 },
+      { name: 'Python', level: 82 },
+      { name: 'FastAPI', level: 80 },
       { name: 'REST APIs', level: 88 },
     ],
   },
@@ -116,10 +115,7 @@ export const skillCategories = [
   {
     title: 'Cloud',
     icon: 'cloud',
-    skills: [
-      { name: 'Azure', level: 78 },
-      { name: 'Power BI', level: 85 },
-    ],
+    skills: [{ name: 'Azure', level: 78 }],
   },
   {
     title: 'Tools',
@@ -154,7 +150,7 @@ export const projects = [
     title: 'Data Pulse Dashboard',
     description:
       'A live KPI monitoring dashboard with streaming metrics, animated cards and drill-down views for enterprise reporting.',
-    tech: ['React.js', 'Power BI', 'Azure', 'REST APIs'],
+    tech: ['React.js', 'FastAPI', 'Azure', 'REST APIs'],
     image:
       'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop',
     demo: '#',
@@ -165,8 +161,8 @@ export const projects = [
     id: 'leave-management',
     title: 'Leave Management System',
     description:
-      'An end-to-end leave workflow with role-based approvals, calendar views and email notifications, backed by a Node/Express API.',
-    tech: ['React.js', 'Node.js', 'Express.js', 'MySQL'],
+      'An end-to-end leave workflow with role-based approvals, calendar views and email notifications, backed by a Python FastAPI service.',
+    tech: ['React.js', 'Python', 'FastAPI', 'MySQL'],
     image:
       'https://images.unsplash.com/photo-1506784983877-45594efa4cbe?q=80&w=1200&auto=format&fit=crop',
     demo: '#',
@@ -174,11 +170,11 @@ export const projects = [
     accent: 'cyan',
   },
   {
-    id: 'powerbi-embed',
-    title: 'Power BI Embed Tool',
+    id: 'fastapi-service',
+    title: 'FastAPI Data Service',
     description:
-      'A reusable embedding layer that securely renders Power BI reports inside React apps with token refresh and theming.',
-    tech: ['React.js', 'Power BI', 'Azure', 'TypeScript'],
+      'A high-performance Python FastAPI backend with JWT auth, async endpoints and auto-generated OpenAPI docs, consumed by a React frontend.',
+    tech: ['React.js', 'Python', 'FastAPI', 'Azure'],
     image:
       'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop',
     demo: '#',
@@ -203,7 +199,7 @@ export const achievements = [
   {
     title: 'Internship → Full-Time',
     description:
-      'Converted from a Frontend Developer Intern into a full-time engineer at AAYS Analytics within months.',
+      'Converted from a Frontend Developer Intern into a full-time Full Stack Developer at AAYS Analytics within months.',
     icon: 'trophy',
   },
   {
@@ -213,9 +209,9 @@ export const achievements = [
     icon: 'chart',
   },
   {
-    title: 'Power BI Integration',
+    title: 'Python FastAPI Backends',
     description:
-      'Hands-on experience embedding and theming Power BI reports inside React products.',
+      'Hands-on experience building and integrating Python FastAPI services with React products.',
     icon: 'plug',
   },
   {

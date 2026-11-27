@@ -3,12 +3,13 @@ import { FiArrowDown, FiDownload, FiMail, FiGithub, FiLinkedin } from 'react-ico
 import { profile } from '../data/portfolio'
 import TypingText from './ui/TypingText'
 import MagneticButton from './ui/MagneticButton'
+import FunnyAvatar from './ui/FunnyAvatar'
 import useMousePosition from '../hooks/useMousePosition'
 
 const floatingTags = [
   { label: 'React', x: '-12%', y: '8%', delay: 0 },
   { label: 'TypeScript', x: '108%', y: '14%', delay: 0.4 },
-  { label: 'Power BI', x: '-8%', y: '74%', delay: 0.8 },
+  { label: 'FastAPI', x: '-8%', y: '74%', delay: 0.8 },
   { label: 'Azure', x: '104%', y: '70%', delay: 0.6 },
 ]
 
@@ -143,13 +144,9 @@ export default function Hero() {
 
             {/* avatar */}
             <div className="gradient-border absolute inset-8 overflow-hidden rounded-[2.5rem]">
-              <img
-                src={profile.avatar}
-                alt={profile.name}
-                loading="eager"
-                className="h-full w-full rounded-[2.5rem] object-cover grayscale-[15%] transition-all duration-700 hover:grayscale-0"
-              />
-              <div className="absolute inset-0 rounded-[2.5rem] bg-gradient-to-t from-ink-950/60 to-transparent" />
+              <div className="h-full w-full overflow-hidden rounded-[2.5rem]">
+                <FunnyAvatar nx={nx} ny={ny} />
+              </div>
             </div>
           </motion.div>
 

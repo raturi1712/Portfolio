@@ -79,7 +79,7 @@ export default function About() {
               <p className="text-sm text-white/70">
                 Currently building enterprise products at{' '}
                 <span className="font-semibold text-accent">{profile.company}</span>{' '}
-                — focused on React, Power BI &amp; Azure.
+                — focused on React, Python FastAPI &amp; Azure.
               </p>
             </motion.div>
           </div>

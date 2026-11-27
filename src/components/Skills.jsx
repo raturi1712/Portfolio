@@ -33,7 +33,7 @@ export default function Skills() {
           index="03"
           eyebrow="Skills"
           title="The toolkit behind the work."
-          subtitle="Frontend is home base, but I'm comfortable across the stack — from APIs to cloud."
+          subtitle="Comfortable across the full stack — from React interfaces to Python FastAPI services and the cloud."
         />
 
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
